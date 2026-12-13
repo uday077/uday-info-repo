@@ -1,0 +1,27 @@
+# Uday Patil
+
+> Pune-based DevOps engineer at Crypto 306 since June 2024 and founder of Patil Institute.
+
+## Engineering
+- [Selected projects](https://udaypatil.netlify.app/#projects): CyberUpdates365 infrastructure, WorkTrack Pro on GKE, a private documentation assistant and AWS provisioning with Terraform.
+- [Experience](https://udaypatil.netlify.app/#experience): AWS and Google Cloud deployments, CI/CD, Docker, Helm, Kubernetes and GitOps.
+- [Résumé](https://udaypatil.netlify.app/resume/Uday_Patil_DevOps_Resume.pdf)
+- [GitHub](https://github.com/uday077)
+- [LinkedIn](https://www.linkedin.com/in/uday-patil-devops/)
+
+## Patil Institute
+- [Founders](https://patilinstitute.com/about#about-founder): Uday Patil and Kiran Sonawane.
+- [Online mock interviews](https://patilinstitute.com/interview): Paid practice with feedback for freshers and job switchers, in English and Marathi.
+- [Seminars](https://patilinstitute.com/seminars): IT career awareness in Maharashtra.
+
+## Digital services
+- [Patil Institute services](https://patilinstitute.com/services): Website design, portfolios, SEO, AEO, LLMO and workflow automation.
+- [Uday’s website projects](https://udaypatil.netlify.app/#services)
+- [Bestow Fitness Academy](https://bestowfitness.com/)
+- [Valeosis Fitness Club](https://valeosisfitnessclub.com/)
+- [CyberUpdates365](https://cyberupdates365.com/)
+- [Kiran Sonawane](https://kiransonawane.netlify.app/)
+- [Mr. Munna Hair Salon](https://mrmunnahairsalon.netlify.app/)
+
+## Contact
+- [Engineering and seminar enquiries](https://udaypatil.netlify.app/#contact): udaypatildevops@gmail.com

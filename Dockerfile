@@ -12,6 +12,8 @@ COPY index.html .
 COPY styles.css .
 COPY script.js .
 COPY images/ ./images/
+COPY resume/ ./resume/
+COPY llms.txt google35a51d4e6f2580ff.html ./
 COPY sitemap.xml .
 COPY robots.txt .
 
